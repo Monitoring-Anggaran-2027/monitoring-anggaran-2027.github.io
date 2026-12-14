@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Monitoring Anggaran 2027 UP2D Jawa Timur</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%278%27 fill=%27%2300a3e0%27/%3E%3Cpath d=%27M18 4 7 18h7l-2 10 12-15h-7z%27 fill=%27%23ffd200%27/%3E%3C/svg%3E">
+<meta name="description" content="Portal Monitoring Anggaran 2027 PLN UP2D Jawa Timur.">
+<meta name="theme-color" content="#04142b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Hanken+Grotesk:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#04142b;--bg2:#071e3d;--ink:#eaf4ff;--mute:#9db6d4;--blue:#00a3e0;--cyan:#5fd4ff;--yel:#ffd200;--line:rgba(95,212,255,.18);--card:rgba(10,40,80,.55);--g:20px}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
+h1,h2,h3{font-family:Rajdhani,"Hanken Grotesk",sans-serif;line-height:1.05;margin:0}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(var(--g),env(safe-area-inset-left)) 0 max(var(--g),env(safe-area-inset-right))}
+:focus-visible{outline:2px solid var(--yel);outline-offset:3px}
+@media(max-width:560px){:root{--g:16px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:20;background:rgba(4,20,43,.85);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:14px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.bolt{width:36px;height:36px;flex:none;border-radius:10px;background:linear-gradient(145deg,#0a5fa8,var(--blue));display:grid;place-items:center;box-shadow:0 0 18px rgba(0,163,224,.5)}
+.brand b{display:block;font:700 19px/1 Rajdhani,sans-serif;white-space:nowrap}
+.brand small{display:block;color:var(--mute);font-size:13px;margin-top:2px}
+nav .sp{flex:1}
+nav .lnk{color:var(--mute);text-decoration:none;font-weight:500;padding:12px 8px}
+nav .lnk:hover{color:var(--ink)}
+.clock{font:600 15px/1 Rajdhani,sans-serif;color:var(--cyan);border:1px solid var(--line);border-radius:999px;padding:9px 14px;white-space:nowrap;font-variant-numeric:tabular-nums}
+@media(max-width:760px){nav .lnk{display:none}}
+@media(max-width:560px){nav .wrap{height:58px;gap:10px}.brand small{display:none}.brand b{font-size:17px}.bolt{width:32px;height:32px}.clock{font-size:14px;padding:8px 11px}.clock .s{display:none}}
+</style>
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Ke atas">
+      <span class="bolt"><svg width="18" height="22" viewBox="0 0 18 22" aria-hidden="true"><path d="M11 0 1 13h6l-2 9 11-14h-6z" fill="#ffd200"/></svg></span>
+      <span><b>PLN UP2D Jawa Timur</b><small>Unit Pelaksana Pengatur Distribusi</small></span>
+    </a>
+    <span class="sp"></span>
+    <a class="lnk" href="#utama">Modul utama</a>
+    <a class="lnk" href="#modul">Modul lainnya</a>
+    <span class="clock" id="clock" aria-label="Waktu sekarang">--:--<span class="s">:--</span> WIB</span>
+  </div>
+</nav>
+
+<style>
+.hero{position:relative;overflow:hidden;background:radial-gradient(1100px 620px at 72% 45%,#0b3a72 0%,transparent 60%),linear-gradient(180deg,var(--bg2),var(--bg));border-bottom:1px solid var(--line)}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:48px 48px;-webkit-mask-image:radial-gradient(circle at 72% 45%,#000 0%,transparent 72%);mask-image:radial-gradient(circle at 72% 45%,#000 0%,transparent 72%);opacity:.5;pointer-events:none}
+.top{position:relative;display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1fr);gap:28px;align-items:center;padding-top:32px;padding-bottom:36px}
+.tag{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(255,210,0,.4);color:var(--yel);border-radius:999px;padding:6px 14px;font-weight:600;font-size:14px;margin-bottom:16px}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--yel);box-shadow:0 0 10px var(--yel);animation:blink 1.6s infinite}
+@keyframes blink{50%{opacity:.25}}
+.hero h1{font-size:clamp(34px,4.6vw,60px);font-weight:700;color:#fff}
+.hero h1 span{display:block;color:var(--yel);text-shadow:0 0 28px rgba(255,210,0,.35)}
+.hero p{color:var(--mute);font-size:17px;max-width:500px;margin:14px 0 22px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 20px;border-radius:12px;font-weight:600;text-decoration:none;border:1px solid var(--line)}
+.btn.pri{background:var(--yel);color:#04142b;border-color:var(--yel);box-shadow:0 8px 30px rgba(255,210,0,.25)}
+.btn.sec:hover{border-color:var(--cyan)}
+.flow{stroke-dasharray:6 18;animation:flow 1.4s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-48}}
+.pulse{animation:pulse 2.4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes pulse{50%{transform:scale(1.3);opacity:.45}}
+.spin{animation:spin 30s linear infinite;transform-origin:250px 225px}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(max-width:900px){.top{grid-template-columns:minmax(0,1fr);gap:20px}}
+@media(max-width:560px){.top{padding-top:26px;padding-bottom:28px}.hero p{font-size:16px;margin:12px 0 18px}.cta .btn{flex:1 1 0;padding:0 12px}.tag{font-size:13px;margin-bottom:12px}}
+</style>
+<style>
+/* Jaringan 5 modul utama */
+#utama{position:relative;width:100%;max-width:580px;justify-self:center}
+.net{position:relative;width:100%;aspect-ratio:500/450}
+#netsvg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.net .ln{transition:stroke-opacity .25s,stroke-width .25s}
+.net .ln.hi{stroke-opacity:1;stroke-width:3.5}
+.nd{position:absolute;transform:translate(-50%,-50%);width:min(188px,37%);display:flex;align-items:center;gap:10px;padding:9px 12px 9px 9px;border-radius:14px;background:#06203f;border:1.5px solid rgba(95,212,255,.55);text-decoration:none;box-shadow:0 0 0 4px rgba(4,20,43,.6),0 10px 26px rgba(0,0,0,.35);transition:border-color .25s,box-shadow .25s,transform .25s}
+.nd .ic{width:38px;height:38px;border-radius:11px}
+.nd .tx{display:flex;flex-direction:column;line-height:1.15}
+.nd b{font:700 13px/1 Rajdhani,sans-serif;color:var(--yel);letter-spacing:.3px}
+.nd strong{font:700 16px/1.1 Rajdhani,sans-serif;color:#fff;margin-top:2px}
+.nd em{font-style:normal;font-size:12px;color:var(--mute);margin-top:3px}
+a.nd{border-color:var(--yel)}a.nd em{color:var(--yel)}
+@media(hover:hover){.nd:hover,.nd:focus-visible{border-color:var(--yel);box-shadow:0 0 0 4px rgba(4,20,43,.6),0 0 26px rgba(255,210,0,.28);transform:translate(-50%,-50%) scale(1.04)}}
+.hubm{display:none}
+@media(max-width:560px){
+ .net{aspect-ratio:auto;padding:0 0 0 46px}
+ #netsvg{display:none}
+ .net::before{content:"";position:absolute;left:21px;top:30px;bottom:34px;width:3px;border-radius:3px;background:repeating-linear-gradient(180deg,var(--yel) 0 6px,transparent 6px 18px);animation:feed 1.2s linear infinite;opacity:.9}
+ .net::after{content:"";position:absolute;left:22px;top:30px;bottom:34px;width:1px;background:rgba(95,212,255,.35)}
+ @keyframes feed{to{background-position:0 18px}}
+ .hubm{display:flex;align-items:center;gap:12px;margin:0 0 12px -46px}
+ .hubm i{width:44px;height:44px;flex:none;border-radius:50%;display:grid;place-items:center;background:#04142b;border:2px solid var(--yel);box-shadow:0 0 18px rgba(255,210,0,.35);position:relative;z-index:1}
+ .hubm b{display:block;font:700 20px/1.1 Rajdhani,sans-serif;color:#fff}
+ .hubm span{color:var(--mute);font-size:13px}
+ .nd{position:relative;left:auto!important;top:auto!important;transform:none;width:100%;margin-bottom:10px;padding:10px 14px 10px 10px;min-height:64px;box-shadow:none}
+ .nd::before{content:"";position:absolute;left:-30px;top:50%;width:30px;height:2px;background:rgba(95,212,255,.5)}
+ .nd::after{content:"";position:absolute;left:-30px;top:50%;width:10px;height:10px;margin:-4px 0 0 -4px;border-radius:50%;background:var(--yel);box-shadow:0 0 8px var(--yel)}
+ .nd .ic{width:42px;height:42px}
+ .nd strong{font-size:18px}
+ .nd .tx{flex:1}
+ .nd .chev{display:grid}
+}
+.chev{display:none;place-items:center;width:30px;height:30px;flex:none;border-radius:50%;border:1px solid var(--line);color:var(--cyan)}
+a.nd .chev{background:var(--yel);border-color:var(--yel);color:#04142b}
+</style>
+<header class="hero" id="top">
+  <div class="wrap top">
+    <div>
+      <div class="tag"><span class="dot"></span>Tahun Anggaran 2027</div>
+      <h1>Monitoring Anggaran<span>2027 UP2D Jawa Timur</span></h1>
+      <p>Satu pintu untuk semua modul monitoring anggaran, kontrak, pekerjaan dan material. Pilih salah satu dari 5 modul utama di jaringan ini.</p>
+      <div class="cta">
+        <a class="btn pri" href="#utama">Modul utama
+          <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10M4 9l4 4 4-4" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg></a>
+        <a class="btn sec" href="#modul">Modul lainnya</a>
+      </div>
+    </div>
+    <div id="utama" role="navigation" aria-label="5 modul utama">
+      <div class="net" id="net">
+        <div class="hubm"><i><svg width="18" height="22" viewBox="0 0 18 22" aria-hidden="true"><path d="M11 0 1 13h6l-2 9 11-14h-6z" fill="#ffd200"/></svg></i><div><b>Modul utama</b><span>5 modul prioritas · TA 2027</span></div></div>
+        <svg viewBox="0 0 500 450" aria-hidden="true" id="netsvg"></svg>
+      </div>
+    </div>
+  </div>
+</header>
+
+<style>
+.stats{border-bottom:1px solid var(--line);background:var(--bg2)}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.stat{padding:22px 18px;border-left:1px solid var(--line)}
+.stat:first-child{border-left:0;padding-left:0}
+.stat b{display:block;font:700 34px/1 Rajdhani,sans-serif;color:#fff;font-variant-numeric:tabular-nums}
+.stat b.y{color:var(--yel)}
+.stat span{color:var(--mute);font-size:14px}
+@media(max-width:700px){.stats .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.stat{padding:16px 14px}.stat:nth-child(odd){border-left:0;padding-left:0}.stat:nth-child(n+3){border-top:1px solid var(--line)}.stat b{font-size:28px}.stat span{font-size:13px}}
+</style>
+<section class="stats" aria-label="Ringkasan">
+  <div class="wrap">
+    <div class="stat"><b id="sTotal">10</b><span>Modul monitoring</span></div>
+    <div class="stat"><b class="y" id="sLive">0</b><span>Tautan aktif</span></div>
+    <div class="stat"><b id="sDays">–</b><span id="sDaysL">Hari menuju TA 2027</span></div>
+    <div class="stat"><b id="sCat">–</b><span>Kategori data</span></div>
+  </div>
+</section>
+
+<style>
+#modul{padding:60px 0 68px;background:linear-gradient(180deg,var(--bg),#03101f)}
+.head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:18px;margin-bottom:22px}
+.head h2{font-size:clamp(30px,4vw,44px);color:#fff}
+.head p{color:var(--mute);margin:8px 0 0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.chip{flex:none;min-height:42px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--mute);font:500 15px "Hanken Grotesk",sans-serif;cursor:pointer;white-space:nowrap}
+.chip:hover{color:var(--ink)}
+.chip[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:16px}
+.card{position:relative;display:flex;flex-direction:column;gap:14px;padding:22px;border-radius:18px;border:1px solid var(--line);background:var(--card);text-decoration:none;overflow:hidden;transition:transform .25s,border-color .25s,box-shadow .25s;min-height:190px}
+.card::after{content:"";position:absolute;inset:-1px;border-radius:18px;background:radial-gradient(400px 160px at var(--mx,50%) -20%,rgba(95,212,255,.18),transparent 70%);opacity:0;transition:opacity .3s;pointer-events:none}
+@media(hover:hover){a.card:hover{transform:translateY(-4px);border-color:rgba(95,212,255,.5);box-shadow:0 18px 40px rgba(0,0,0,.35)}a.card:hover::after{opacity:1}}
+.ic{width:48px;height:48px;flex:none;border-radius:14px;display:grid;place-items:center;background:rgba(0,163,224,.14);border:1px solid rgba(95,212,255,.3);color:var(--cyan)}
+.card h3{font-size:23px;color:#fff}
+.card p{margin:0;color:var(--mute);font-size:15px;flex:1}
+.meta{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:13px}
+.cat{color:var(--cyan);font-weight:600}
+.st{display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:4px 10px;font-weight:600;font-size:13px;white-space:nowrap}
+.st.on{background:rgba(255,210,0,.14);color:var(--yel)}
+.st.off{background:rgba(157,182,212,.12);color:var(--mute)}
+.num{position:absolute;right:18px;top:14px;font:700 15px Rajdhani,sans-serif;color:rgba(157,182,212,.45)}
+.empty{display:none;color:var(--mute);padding:30px 0;text-align:center}
+.note{margin-top:22px;color:var(--mute);font-size:14px}
+@media(max-width:560px){
+ #modul{padding:40px 0 48px}.head{margin-bottom:16px;gap:14px}
+ .chips{flex-wrap:nowrap;overflow-x:auto;margin:0 calc(-1*var(--g)) 16px;padding:0 var(--g) 2px;scrollbar-width:none}.chips::-webkit-scrollbar{display:none}
+ .cards{gap:10px}
+ .card{display:grid;grid-template-columns:auto minmax(0,1fr);grid-template-areas:"ic t" "ic d" "m m";column-gap:14px;row-gap:4px;min-height:0;padding:16px;border-radius:16px}
+ .card .ic{grid-area:ic;width:44px;height:44px;align-self:start}
+ .card h3{grid-area:t;font-size:20px;padding-right:26px}
+ .card p{grid-area:d;font-size:14px}
+ .card .meta{grid-area:m;margin-top:8px}
+ .num{right:14px;top:16px}
+}
+</style>
+<section id="modul">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <h2>Modul lainnya</h2>
+        <p>Kontrak, checklist, data master dan material.</p>
+      </div>
+    </div>
+    <div class="chips" id="chips" role="group" aria-label="Filter kategori"></div>
+    <div class="cards" id="cards"></div>
+    <div class="empty" id="empty">Tidak ada modul yang cocok.</div>
+    <p class="note">Tautan setiap modul TA 2027 sedang disiapkan dan akan diperbarui berkala.</p>
+  </div>
+</section>
+
+<style>
+footer{background:#020b18;border-top:3px solid var(--yel);padding:24px 0 max(24px,env(safe-area-inset-bottom));color:var(--mute);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:6px 16px;justify-content:space-between;align-items:center}
+footer b{color:var(--ink)}
+</style>
+
+<footer>
+  <div class="wrap">
+    <span><b>PLN UP2D Jawa Timur</b> · Monitoring Anggaran 2027</span>
+    <span>Penggunaan internal</span>
+  </div>
+</footer>
+
+<script>
+{
+/* ====== EDIT DI SINI ======
+   url  : isi tautan modul (kosong = "Segera diperbarui")
+   utama: true = tampil di "Modul utama" (halaman depan), urutan sesuai daftar ini
+   ========================== */
+const MODUL = [
+  {n:"Dashboard Management", c:"Anggaran", d:"Ringkasan kinerja anggaran untuk manajemen.", i:"dash", utama:true, url:"https://docs.google.com/spreadsheets/d/18gxWFnp4wjnymGWyKkGouTuKsYzvnx2ieDH61wwq1Bk/edit?usp=drive_link"},
+  {n:"Monitoring Luncuran 2027", c:"Anggaran", d:"Pantau luncuran anggaran dari tahun sebelumnya.", i:"roll", utama:true, url:"https://docs.google.com/spreadsheets/d/1r7kvdTiWwR9pjWuB6jnHCSQ956bEXqPul7b2JKWwREU/edit?usp=drive_link"},
+  {n:"Monitoring AI", c:"Penyerapan", d:"Realisasi Anggaran Investasi per program dan pos.", i:"bolt", utama:true, url:"https://docs.google.com/spreadsheets/d/1x0viYUR8A9ssO6hwJHo_3yKeYVg5fmg3Eph0rpO4Lm8/edit?gid=1533564162#gid=1533564162"},
+  {n:"Monitoring AO", c:"Penyerapan", d:"Realisasi Anggaran Operasi dan pemeliharaan.", i:"gear", utama:true, url:"https://docs.google.com/spreadsheets/d/1sb0uGdOyNqHGYccUx9R6Vx0qhilhGVRkknzE0FMm98E/edit?usp=drive_link"},
+  {n:"Progres Pekerjaan", c:"Pelaksanaan", d:"Status fisik dan administrasi setiap pekerjaan.", i:"prog", utama:true, url:"https://docs.google.com/spreadsheets/d/1GCV8fry7EaePwkjWBxT7Yy5bN8IadtGUERY_IlqHYh8/edit?usp=sharing"},
+  {n:"Scan Kontrak", c:"Kontrak", d:"Arsip pindaian dokumen kontrak dan amandemen.", i:"doc", url:""},
+  {n:"Check List VIP AI", c:"Checklist", d:"Daftar periksa kelengkapan VIP Anggaran Investasi.", i:"check", url:"https://docs.google.com/spreadsheets/d/1hFw3uLiEJaJYs5WF7t1Of1cGspXIyTsjAAq3oqpGHDU/edit?gid=0#gid=0"},
+  {n:"Check List VIP AO", c:"Checklist", d:"Daftar periksa kelengkapan VIP Anggaran Operasi.", i:"check", url:"https://docs.google.com/spreadsheets/d/1P6FUOzJYOUoJXkhEeilFRV1QGm0XPIPNxOEfsF35NJA/edit?gid=0#gid=0"},
+  {n:"Daftar Kode SAP Vendor", c:"Data master", d:"Referensi kode vendor di SAP.", i:"vendor", url:"https://docs.google.com/spreadsheets/d/1Z-i3Vx2hED2XEnDDAjJfeyeLPp1XR6NSohWsb3mGhEI/edit?usp=drive_link"},
+  {n:"Monitoring Material", c:"Pelaksanaan", d:"Ketersediaan dan pemakaian material proyek.", i:"box", url:""}
+];
+
+const P = {
+  dash:'<rect x="3" y="3" width="8" height="10" rx="2"/><rect x="13" y="3" width="8" height="6" rx="2"/><rect x="13" y="11" width="8" height="10" rx="2"/><rect x="3" y="15" width="8" height="6" rx="2"/>',
+  roll:'<path d="M3 17l5-5 4 4 8-9"/><path d="M15 7h5v5"/>',
+  bolt:'<path d="M13 2 4 14h7l-1 8 9-12h-7z"/>',
+  gear:'<circle cx="12" cy="12" r="3.5"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/>',
+  doc:'<path d="M6 2h8l5 5v15H6z"/><path d="M14 2v5h5M9 13h7M9 17h7"/>',
+  prog:'<path d="M3 20h18"/><rect x="5" y="11" width="3" height="7"/><rect x="10.5" y="7" width="3" height="11"/><rect x="16" y="4" width="3" height="14"/>',
+  check:'<rect x="3" y="3" width="18" height="18" rx="4"/><path d="m8 12 3 3 5-6"/>',
+  vendor:'<path d="M3 9l1.5-5h15L21 9"/><path d="M4 9v11h16V9"/><path d="M3 9h18M9 20v-6h6v6"/>',
+  box:'<path d="M3 7l9-4 9 4-9 4z"/><path d="M3 7v10l9 4 9-4V7M12 11v10"/>'
+};
+const esc = s => String(s).replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+const live = m => /^https?:\/\//i.test(m.url || "");
+const icon = k => `<span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${P[k] || P.doc}</svg></span>`;
+const status = m => live(m) ? '<span class="st on">● Buka</span>' : '<span class="st off">Segera diperbarui</span>';
+const wrapLink = (m, cls, inner) => live(m)
+  ? `<a class="${cls}" href="${esc(m.url)}" target="_blank" rel="noopener">${inner}</a>`
+  : `<div class="${cls}" aria-disabled="true" title="Tautan segera diperbarui">${inner}</div>`;
+
+const utama = MODUL.filter(m => m.utama), lain = MODUL.filter(m => !m.utama);
+
+/* Modul utama: jaringan 5 node */
+const POS = [[92,168],[250,52],[408,168],[355,388],[145,388]];
+const net = document.getElementById("net"), svg = document.getElementById("netsvg");
+const C = [250,225], ring = POS.map(p => p.join(",")).join(" ");
+svg.innerHTML = `
+  <defs><radialGradient id="core" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ffd200" stop-opacity=".85"/><stop offset=".45" stop-color="#00a3e0" stop-opacity=".3"/><stop offset="1" stop-color="#00a3e0" stop-opacity="0"/></radialGradient></defs>
+  <circle cx="250" cy="225" r="175" fill="url(#core)" opacity=".35"/>
+  <g class="spin" fill="none" stroke="#5fd4ff" stroke-opacity=".3"><circle cx="250" cy="225" r="150" stroke-dasharray="2 10"/><circle cx="250" cy="225" r="112" stroke-dasharray="40 14" stroke-opacity=".22"/></g>
+  <polygon points="${ring}" fill="none" stroke="#5fd4ff" stroke-opacity=".28" stroke-width="1.5"/>
+  ${POS.slice(0, utama.length).map((p,k) => `<line class="ln" data-k="${k}" x1="${C[0]}" y1="${C[1]}" x2="${p[0]}" y2="${p[1]}" stroke="#5fd4ff" stroke-opacity=".45" stroke-width="1.5"/>
+   <line class="flow" x1="${C[0]}" y1="${C[1]}" x2="${p[0]}" y2="${p[1]}" stroke="#ffd200" stroke-width="2.5" stroke-linecap="round" style="animation-delay:${-k*.28}s"/>`).join('')}
+  <circle cx="250" cy="225" r="46" fill="#04142b" stroke="#ffd200" stroke-width="2.5"/>
+  <circle class="pulse" cx="250" cy="225" r="58" fill="none" stroke="#ffd200" stroke-opacity=".3"/>
+  <path d="M256 194 236 228h13l-5 26 22-36h-13z" fill="#ffd200"/>`;
+net.insertAdjacentHTML("beforeend", utama.map((m,k) => {
+  const p = POS[k] || C;
+  const inner = `${icon(m.i)}<span class="tx"><b>${String(k+1).padStart(2,'0')}</b><strong>${esc(m.n)}</strong><em>${live(m) ? "Buka modul →" : "Segera diperbarui"}</em></span><span class="chev"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3l5 5-5 5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg></span>`;
+  const st = `style="left:${p[0]/5}%;top:${p[1]/4.5}%" data-k="${k}"`;
+  return live(m) ? `<a class="nd" ${st} href="${esc(m.url)}" target="_blank" rel="noopener">${inner}</a>` : `<div class="nd" ${st} tabindex="0" aria-disabled="true" title="Tautan segera diperbarui">${inner}</div>`;
+}).join(''));
+const hi = (k, on) => { const l = svg.querySelector(`.ln[data-k="${k}"]`); if (l) l.classList.toggle("hi", on); };
+net.querySelectorAll(".nd").forEach(n => {
+  ["mouseenter","focus"].forEach(e => n.addEventListener(e, () => hi(n.dataset.k, true)));
+  ["mouseleave","blur"].forEach(e => n.addEventListener(e, () => hi(n.dataset.k, false)));
+});
+
+/* Modul lainnya + pencarian (mencakup semua modul) */
+const chips = document.getElementById("chips"), cards = document.getElementById("cards"), empty = document.getElementById("empty");
+const cats = ["Semua", ...new Set(lain.map(m => m.c))];
+let cat = "Semua";
+try { const s = localStorage.getItem("up2d-cat"); if (cats.includes(s)) cat = s; } catch(e) {}
+
+function render(){
+  chips.innerHTML = cats.map(c => `<button class="chip" type="button" aria-pressed="${c===cat}" data-c="${esc(c)}">${esc(c)}</button>`).join('');
+  const list = lain.filter(m => cat==="Semua" || m.c===cat);
+  cards.innerHTML = list.map(m => wrapLink(m, "card", `
+      <span class="num">${String(MODUL.indexOf(m)+1).padStart(2,'0')}</span>${icon(m.i)}
+      <h3>${esc(m.n)}</h3><p>${esc(m.d)}</p>
+      <span class="meta"><span class="cat">${esc(m.utama ? m.c + " · Utama" : m.c)}</span>${status(m)}</span>`)).join('');
+  empty.style.display = list.length ? "none" : "block";
+}
+chips.addEventListener("click", e => { const b = e.target.closest(".chip"); if(!b) return; cat = b.dataset.c; try{localStorage.setItem("up2d-cat",cat)}catch(e){} render(); });
+cards.addEventListener("pointermove", e => { const c = e.target.closest(".card"); if(!c) return; const r = c.getBoundingClientRect(); c.style.setProperty("--mx", (e.clientX-r.left)+"px"); });
+render();
+
+document.getElementById("sTotal").textContent = MODUL.length;
+document.getElementById("sLive").textContent = MODUL.filter(live).length;
+document.getElementById("sCat").textContent = new Set(MODUL.map(m => m.c)).size;
+
+/* Jam WIB & hitung hari TA 2027 */
+const clock = document.getElementById("clock"), sDays = document.getElementById("sDays"), sDaysL = document.getElementById("sDaysL");
+const fT = new Intl.DateTimeFormat("en-GB",{timeZone:"Asia/Jakarta",hour:"2-digit",minute:"2-digit",second:"2-digit",hour12:false});
+const fD = new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Jakarta",year:"numeric",month:"2-digit",day:"2-digit"});
+function tick(){
+  const now = new Date();
+  const [h, mi, s] = fT.format(now).split(":");
+  clock.innerHTML = `${h}:${mi}<span class="s">:${s}</span> WIB`;
+  const p = fD.format(now).split("-").map(Number);
+  const today = Date.UTC(p[0],p[1]-1,p[2]), start = Date.UTC(2027,0,1), end = Date.UTC(2027,11,31);
+  if (today < start) { sDays.textContent = Math.round((start - today)/864e5); sDaysL.textContent = "Hari menuju TA 2027"; }
+  else if (today <= end) { sDays.textContent = Math.round((end - today)/864e5); sDaysL.textContent = "Hari tersisa TA 2027"; }
+  else { sDays.textContent = "Selesai"; sDaysL.textContent = "TA 2027"; }
+}
+tick(); setInterval(tick, 1000);
+}
+</script>
+</body>
+</html>
