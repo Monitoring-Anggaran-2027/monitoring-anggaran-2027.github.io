@@ -2,7 +2,7 @@
 
 Portal tautan modul monitoring anggaran TA 2027.
 
-Alamat web: https://monitoring-anggaran-2027.github.io/monitoring-anggaran-2027/
+Alamat web: https://monitoring-anggaran-2027.github.io/
 
 ## Mengubah link modul
 1. Buka `index.html`, klik ikon pensil (Edit).
