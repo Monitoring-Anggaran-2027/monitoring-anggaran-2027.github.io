@@ -2,7 +2,7 @@
 
 Portal tautan modul monitoring anggaran TA 2027.
 
-Alamat web: https://renup2djatim.github.io/monitoring-anggaran-2027/
+Alamat web: https://monitoring-anggaran-2027.github.io/monitoring-anggaran-2027/
 
 ## Mengubah link modul
 1. Buka `index.html`, klik ikon pensil (Edit).
